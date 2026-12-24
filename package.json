@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/bereketeabsharew16/secure-pipeline-assignment-DBU-0420-17/issues"
   },
-  "homepage": "https://github.com/bereketeabsharew16/secure-pipeline-assignment-DBU-0420-17#readme"
+  "homepage": "https://github.com/bereketeabsharew16/secure-pipeline-assignment-DBU-0420-17#readme",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
 }

@@ -1,0 +1,11 @@
+version: 1
+hard_gate:
+  severity: [CRITICAL, HIGH]
+  action: fail
+soft_gate:
+  severity: [MEDIUM, LOW]
+  action: warn
+exceptions:
+  - id: CVE-2020-28500
+    reason: "lodash ReDoS; affected functions are not used with user input"
+    expired_at: "2027-01-23"
